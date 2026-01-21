@@ -1,0 +1,11 @@
+# PDF処理ライブラリ
+PyMuPDF>=1.23.0  # fitz - 高速・座標付きテキスト抽出
+pdfminer.six>=20221105  # 詳細なレイアウト解析
+
+# 表抽出ライブラリ
+camelot-py[cv]>=0.11.0  # 表抽出（OpenCV版）
+tabula-py>=2.9.0  # 表抽出（代替手段）
+
+# 依存関係
+opencv-python>=4.8.0  # Camelotの画像処理用
+ghostscript>=0.7  # Camelotの依存関係
